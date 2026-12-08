@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=PorkSandwitch&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Tinkerer%20%E2%80%A2%20Android%20%26%20Userscripts%20%E2%80%A2%20Lightweight%20tools&descAlignY=58&descSize=16" width="100%" alt="header" />
+<h1>🥪 PorkSandwitch</h1>
+
+<p><b>Tinkerer • Android & Userscripts • Lightweight tools</b></p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+lightweight+tools;Making+YouTube+nicer+on+low-end+PCs;Porting+projects+to+Android" alt="Typing SVG" />
@@ -84,8 +86,9 @@ A lightweight userscript that makes YouTube look better without making your PC s
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PorkSandwitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PorkSandwitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img src="https://img.shields.io/github/stars/PorkSandwitch/YouTube-Video-Enhancer?style=for-the-badge&logo=github&label=Enhancer%20stars&color=58A6FF&labelColor=0d1117" />
+<img src="https://img.shields.io/github/stars/PorkSandwitch/PiraChest-Android?style=for-the-badge&logo=github&label=PiraChest%20stars&color=3DDC84&labelColor=0d1117" />
+<img src="https://img.shields.io/github/last-commit/PorkSandwitch/YouTube-Video-Enhancer?style=for-the-badge&logo=git&label=Last%20commit&color=F05032&labelColor=0d1117" />
 
 <br/>
 
@@ -104,4 +107,6 @@ A lightweight userscript that makes YouTube look better without making your PC s
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+<div align="center">
+  <sub>Thanks for stopping by ⭐</sub>
+</div>
