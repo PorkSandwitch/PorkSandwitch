@@ -1,8 +1,7 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f6feb,100:8957e5&height=260&section=header&text=PorkSandwitch&fontColor=ffffff&fontSize=68&fontAlignY=40&animation=fadeIn&desc=Android%20%C2%B7%20Userscripts%20%C2%B7%20Lightweight%20tools&descAlignY=64&descSize=21" width="100%" alt="PorkSandwitch" />
-
-<h1>🥪 PorkSandwitch</h1>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f6feb,100:8957e5&height=260&section=header&text=%F0%9F%A5%AA%20PorkSandwitch&fontColor=ffffff&fontSize=64&fontAlignY=40&animation=fadeIn&desc=Android%20%C2%B7%20Userscripts%20%C2%B7%20Lightweight%20tools&descAlignY=64&descSize=20" width="100%" alt="PorkSandwitch" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=A371F7&center=true&vCenter=true&width=600&height=45&lines=Building+lightweight+tools;Making+YouTube+nicer+on+low-end+PCs;Porting+projects+to+Android;Fast.+Simple.+Useful." alt="Typing SVG" />
@@ -28,10 +27,10 @@
 <h2 align="center">⚡ About me</h2>
 
 <p align="center">
-  <big>I build small, focused tools that make everyday software better.</big>
-  <br/><br/>
-  Browser userscripts that run smoothly even on <b>low-end PCs</b>,<br/>
-  Android ports of projects I love, and practical guides for everyday devices.
+<big>I build small, focused tools that make everyday software better.</big>
+<br/><br/>
+Browser userscripts that run smoothly even on <b>low-end PCs</b>,<br/>
+Android ports of projects I love, and practical guides for everyday devices.
 </p>
 
 <div align="center">
@@ -58,13 +57,13 @@
 
 <h2>✨ YouTube Video Enhancer</h2>
 
+<p>
 A lightweight userscript that makes YouTube look better without making your PC suffer.
-
+<br/><br/>
 Tune <b>contrast, brightness, saturation</b> and optional <b>sharpening</b> from a small draggable panel, save presets, and let it auto-apply.
-
+<br/><br/>
 Built from the ground up for low-end PCs.
-
-<br/>
+</p>
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Userscript-00485B?style=flat-square&logo=tampermonkey&logoColor=white" />
@@ -96,7 +95,9 @@ Built from the ground up for low-end PCs.
 
 <h2>📱 PiraChest-Android</h2>
 
+<p>
 Android adaptation of PiraChest: anime browsing, built-in player, quality selection, and YouTube downloads with a download manager.
+</p>
 
 <br/>
 
@@ -116,9 +117,9 @@ Android adaptation of PiraChest: anime browsing, built-in player, quality select
 
 <h2>🥪 Lava S91 Tablet Guide</h2>
 
-A practical setup and customization guide for the Lava S91 tablet.
-
-Covers factory reset, Safe Mode setup, Play Store restrictions, Aurora Store installation, and wallpaper customization.
+<p>
+A practical setup and customization guide for the Lava S91 tablet. Covers factory reset, Safe Mode setup, Play Store restrictions, Aurora Store installation, and wallpaper customization.
+</p>
 
 <br/>
 
@@ -127,14 +128,24 @@ Covers factory reset, Safe Mode setup, Play Store restrictions, Aurora Store ins
 
 <br/><br/>
 
-<a href="https://github.com/PorkSandwitch">
-<img src="https://img.shields.io/badge/Explore%20my%20repositories%20%E2%86%92-1f6feb?style=for-the-badge&labelColor=0d1117" />
+<a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide">
+<img src="https://img.shields.io/badge/View%20repo%20%E2%86%92-3DDC84?style=for-the-badge&labelColor=0d1117" />
 </a>
 
 </td>
 
 </tr>
 </table>
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://github.com/PorkSandwitch?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20all%20my%20repositories%20%E2%86%92-8957e5?style=for-the-badge&labelColor=0d1117" />
+</a>
+
 </div>
 
 <br/>
