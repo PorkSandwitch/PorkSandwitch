@@ -110,11 +110,7 @@ Built from the ground up for low-end PCs.
 <h2 align="center">📊 GitHub stats</h2>
 
 <div align="center">
-<img width="49%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="PorkSandwitch profile details" />
-<img width="49%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-<img width="49%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
-<img width="49%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commits" />
-<img width="98%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Most productive time of day" />
+<img width="55%" src="https://raw.githubusercontent.com/PorkSandwitch/PorkSandwitch/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="PorkSandwitch GitHub stats" />
 <br/><br/>
 <img src="https://streak-stats.demolab.com?user=PorkSandwitch&theme=tokyonight&hide_border=true&background=0d1117&ring=8957E5&fire=1F6FEB" alt="GitHub streak" />
 </div>
