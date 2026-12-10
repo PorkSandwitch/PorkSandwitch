@@ -18,7 +18,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=PorkSandwitch&label=Profile%20views&color=1f6feb&style=flat-square&labelColor=0d1117" />
 <img src="https://img.shields.io/github/followers/PorkSandwitch?label=Followers&style=flat-square&color=8957e5&labelColor=0d1117" />
-<img src="https://img.shields.io/github/stars/PorkSandwitch?label=Total%20stars&style=flat-square&color=1f6feb&labelColor=0d1117" />
 
 </div>
 
@@ -92,22 +91,6 @@ Built from the ground up for low-end PCs.
 <p align="center"><sub>This section is generated automatically. New repositories show up on their own.</sub></p>
 
 <!--START_SECTION:repos-->
-<div align="center">
-<table>
-<tr><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=lava-s91-tablet-guide&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="lava-s91-tablet-guide" /></a></td><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/YouTube-Video-Enhancer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=YouTube-Video-Enhancer&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="YouTube-Video-Enhancer" /></a></td></tr>
-<tr><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/youtube-big-yahu-singing"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=youtube-big-yahu-singing&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="youtube-big-yahu-singing" /></a></td><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/MrBeast-Video-Blocker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=MrBeast-Video-Blocker&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="MrBeast-Video-Blocker" /></a></td></tr>
-</table>
-</div>
-
-<details>
-<summary><b>📋 Full list (4 repositories)</b></summary>
-
-- 📦 [**lava-s91-tablet-guide**](https://github.com/PorkSandwitch/lava-s91-tablet-guide) - A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions. · `n/a` · ⭐ 1
-- 📦 [**YouTube-Video-Enhancer**](https://github.com/PorkSandwitch/YouTube-Video-Enhancer) - A lightweight userscript that improves YouTube video clarity with adjustable enhancement, presets, and Auto Enhance. Supports Firefox, Chrome, Edge, and Brave. · `JavaScript` · ⭐ 4
-- 📦 [**youtube-big-yahu-singing**](https://github.com/PorkSandwitch/youtube-big-yahu-singing) - A userscript that replaces every YouTube video with Big Yahu singing · `JavaScript` · ⭐ 1
-- 📦 [**MrBeast-Video-Blocker**](https://github.com/PorkSandwitch/MrBeast-Video-Blocker) - A lightweight Violentmonkey userscript that hides videos from MrBeast channels on YouTube · `JavaScript` · ⭐ 1
-
-</details>
 <!--END_SECTION:repos-->
 
 <br/>
@@ -118,19 +101,6 @@ Built from the ground up for low-end PCs.
 <img src="https://img.shields.io/badge/Explore%20all%20my%20repositories%20%E2%86%92-8957e5?style=for-the-badge&labelColor=0d1117" />
 </a>
 
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f6feb,100:8957e5&height=2&section=header" width="100%" />
-
-<h2 align="center">📊 GitHub stats</h2>
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PorkSandwitch&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb&count_private=true" alt="PorkSandwitch GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PorkSandwitch&layout=compact&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9" alt="Top languages" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=PorkSandwitch&hide_border=true&background=0d1117&ring=8957E5&fire=1F6FEB&currStreakLabel=A371F7&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </div>
 
 <br/>
