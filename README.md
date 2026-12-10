@@ -92,6 +92,22 @@ Built from the ground up for low-end PCs.
 <p align="center"><sub>This section is generated automatically. New repositories show up on their own.</sub></p>
 
 <!--START_SECTION:repos-->
+<div align="center">
+<table>
+<tr><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=lava-s91-tablet-guide&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="lava-s91-tablet-guide" /></a></td><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/YouTube-Video-Enhancer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=YouTube-Video-Enhancer&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="YouTube-Video-Enhancer" /></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/youtube-big-yahu-singing"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=youtube-big-yahu-singing&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="youtube-big-yahu-singing" /></a></td><td width="50%" align="center"><a href="https://github.com/PorkSandwitch/MrBeast-Video-Blocker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PorkSandwitch&repo=MrBeast-Video-Blocker&hide_border=true&bg_color=0d1117&title_color=A371F7&text_color=c9d1d9&icon_color=1f6feb" alt="MrBeast-Video-Blocker" /></a></td></tr>
+</table>
+</div>
+
+<details>
+<summary><b>📋 Full list (4 repositories)</b></summary>
+
+- 📦 [**lava-s91-tablet-guide**](https://github.com/PorkSandwitch/lava-s91-tablet-guide) - A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions. · `n/a` · ⭐ 1
+- 📦 [**YouTube-Video-Enhancer**](https://github.com/PorkSandwitch/YouTube-Video-Enhancer) - A lightweight userscript that improves YouTube video clarity with adjustable enhancement, presets, and Auto Enhance. Supports Firefox, Chrome, Edge, and Brave. · `JavaScript` · ⭐ 4
+- 📦 [**youtube-big-yahu-singing**](https://github.com/PorkSandwitch/youtube-big-yahu-singing) - A userscript that replaces every YouTube video with Big Yahu singing · `JavaScript` · ⭐ 1
+- 📦 [**MrBeast-Video-Blocker**](https://github.com/PorkSandwitch/MrBeast-Video-Blocker) - A lightweight Violentmonkey userscript that hides videos from MrBeast channels on YouTube · `JavaScript` · ⭐ 1
+
+</details>
 <!--END_SECTION:repos-->
 
 <br/>
