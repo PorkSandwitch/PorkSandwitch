@@ -95,16 +95,16 @@ Built from the ground up for low-end PCs.
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide">📦 lava-s91-tablet-guide</a></h3>
-<p>A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions.</p>
-<p><img src="https://img.shields.io/github/stars/PorkSandwitch/lava-s91-tablet-guide?style=flat-square&color=1f6feb&labelColor=0d1117" alt="stars" /> <img src="https://img.shields.io/github/last-commit/PorkSandwitch/lava-s91-tablet-guide?style=flat-square&color=8957e5&labelColor=0d1117" alt="last commit" /></p>
-<a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide"><img src="https://img.shields.io/badge/View%20repo%20%E2%86%92-1f6feb?style=for-the-badge&labelColor=0d1117" alt="View lava-s91-tablet-guide" /></a>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/PorkSandwitch/PiraChest-Android">📦 PiraChest-Android</a></h3>
 <p>Android adaptation of PiraChest</p>
 <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/PorkSandwitch/PiraChest-Android?style=flat-square&color=1f6feb&labelColor=0d1117" alt="stars" /> <img src="https://img.shields.io/github/last-commit/PorkSandwitch/PiraChest-Android?style=flat-square&color=8957e5&labelColor=0d1117" alt="last commit" /> <img src="https://img.shields.io/badge/fork-30363d?style=flat-square" alt="fork" /></p>
 <a href="https://github.com/PorkSandwitch/PiraChest-Android"><img src="https://img.shields.io/badge/View%20repo%20%E2%86%92-1f6feb?style=for-the-badge&labelColor=0d1117" alt="View PiraChest-Android" /></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide">📦 lava-s91-tablet-guide</a></h3>
+<p>A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions.</p>
+<p><img src="https://img.shields.io/github/stars/PorkSandwitch/lava-s91-tablet-guide?style=flat-square&color=1f6feb&labelColor=0d1117" alt="stars" /> <img src="https://img.shields.io/github/last-commit/PorkSandwitch/lava-s91-tablet-guide?style=flat-square&color=8957e5&labelColor=0d1117" alt="last commit" /></p>
+<a href="https://github.com/PorkSandwitch/lava-s91-tablet-guide"><img src="https://img.shields.io/badge/View%20repo%20%E2%86%92-1f6feb?style=for-the-badge&labelColor=0d1117" alt="View lava-s91-tablet-guide" /></a>
 </td>
 </tr>
 <tr>
@@ -141,8 +141,8 @@ Built from the ground up for low-end PCs.
 <details>
 <summary><b>📋 Full list (6 repositories)</b></summary>
 
-- 📦 [**lava-s91-tablet-guide**](https://github.com/PorkSandwitch/lava-s91-tablet-guide) - A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions. · `n/a` · ⭐ 1
 - 📦 [**PiraChest-Android**](https://github.com/PorkSandwitch/PiraChest-Android) - Android adaptation of PiraChest · `Kotlin` · ⭐ 3 · fork
+- 📦 [**lava-s91-tablet-guide**](https://github.com/PorkSandwitch/lava-s91-tablet-guide) - A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions. · `n/a` · ⭐ 1
 - 📦 [**YouTube-Video-Enhancer**](https://github.com/PorkSandwitch/YouTube-Video-Enhancer) - A lightweight userscript that improves YouTube video clarity with adjustable enhancement, presets, and Auto Enhance. Supports Firefox, Chrome, Edge, and Brave. · `JavaScript` · ⭐ 4
 - 📦 [**youtube-big-yahu-singing**](https://github.com/PorkSandwitch/youtube-big-yahu-singing) - A userscript that replaces every YouTube video with Big Yahu singing · `JavaScript` · ⭐ 1
 - 📦 [**porksandwitch.github.io**](https://github.com/PorkSandwitch/porksandwitch.github.io) - Build a Jekyll blog in minutes, without touching the command line. · `SCSS` · ⭐ 0 · fork
