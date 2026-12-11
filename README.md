@@ -142,7 +142,7 @@ Built from the ground up for low-end PCs.
 <summary><b>📋 Full list (6 repositories)</b></summary>
 
 - 📦 [**lava-s91-tablet-guide**](https://github.com/PorkSandwitch/lava-s91-tablet-guide) - A step-by-step community guide to Lava S91 government tablet setup, Hello app observations, Aurora Store, wallpaper customization, and known restrictions. · `n/a` · ⭐ 1
-- 📦 [**PiraChest-Android**](https://github.com/PorkSandwitch/PiraChest-Android) - Android adaptation of PiraChest · `Kotlin` · ⭐ 2 · fork
+- 📦 [**PiraChest-Android**](https://github.com/PorkSandwitch/PiraChest-Android) - Android adaptation of PiraChest · `Kotlin` · ⭐ 3 · fork
 - 📦 [**YouTube-Video-Enhancer**](https://github.com/PorkSandwitch/YouTube-Video-Enhancer) - A lightweight userscript that improves YouTube video clarity with adjustable enhancement, presets, and Auto Enhance. Supports Firefox, Chrome, Edge, and Brave. · `JavaScript` · ⭐ 4
 - 📦 [**youtube-big-yahu-singing**](https://github.com/PorkSandwitch/youtube-big-yahu-singing) - A userscript that replaces every YouTube video with Big Yahu singing · `JavaScript` · ⭐ 1
 - 📦 [**porksandwitch.github.io**](https://github.com/PorkSandwitch/porksandwitch.github.io) - Build a Jekyll blog in minutes, without touching the command line. · `SCSS` · ⭐ 0 · fork
